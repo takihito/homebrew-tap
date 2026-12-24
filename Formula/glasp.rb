@@ -1,26 +1,26 @@
 class Glasp < Formula
   desc "CLI tool for developing, managing, and deploying GAS code locally"
   homepage "https://github.com/takihito/glasp"
-  version "0.5.4"
+  version "1.0.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm64?
-      url "https://github.com/takihito/glasp/releases/download/v0.5.4/glasp_v0.5.4_darwin_arm64.tar.gz"
-      sha256 "b59f16925aa12d2c8cd41f7e4850b6f09a6158ebb86fd4e5846b8763cee94a63"
+      url "https://github.com/takihito/glasp/releases/download/v1.0.0/glasp_v1.0.0_darwin_arm64.tar.gz"
+      sha256 "e0e69b0a1f47a03bf8303c693596ae12349d63312744073defcec2712ed43149"
     else
-      url "https://github.com/takihito/glasp/releases/download/v0.5.4/glasp_v0.5.4_darwin_amd64.tar.gz"
-      sha256 "f92e1d23205d40d7875865f485385c7602086aabff5e397787feab16e6dee248"
+      url "https://github.com/takihito/glasp/releases/download/v1.0.0/glasp_v1.0.0_darwin_amd64.tar.gz"
+      sha256 "feae6af04c90c2acd8b2a1ae8a66cbb84913098905bfc674dbc2da73db0f262e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm64?
-      url "https://github.com/takihito/glasp/releases/download/v0.5.4/glasp_v0.5.4_linux_arm64.tar.gz"
-      sha256 "4475bc4b078e332745fef213f712723b7de97f399162bbf2e6c242455a3126b3"
+      url "https://github.com/takihito/glasp/releases/download/v1.0.0/glasp_v1.0.0_linux_arm64.tar.gz"
+      sha256 "d99cdbde26f59fcd5d864290e8e8948446d9fae34c4fa454b8ebb5ac26ac0bc1"
     else
-      url "https://github.com/takihito/glasp/releases/download/v0.5.4/glasp_v0.5.4_linux_amd64.tar.gz"
-      sha256 "1e12f56463e075ed256c1ad9ee1d2dc63b802331f3e82f2a132d6b7942f3bc09"
+      url "https://github.com/takihito/glasp/releases/download/v1.0.0/glasp_v1.0.0_linux_amd64.tar.gz"
+      sha256 "4d6b8fd9fffdde8d69e140d7bc3ad2202c661fd54837ac5862462414df8e9b43"
     end
   end
 
